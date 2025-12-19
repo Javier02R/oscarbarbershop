@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Barbería</title>
+  <link rel="stylesheet" href="./admin.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <header class="header">
+    <img src="logob.png" alt="Logo Barbería" class="logo">
+    <h1>Administrador</h1>
+    <p>Citas 24 y 25 de diciembre</p>
+  </header>
+
+  <!-- CONTENEDOR GENERAL -->
+  <div class="admin-container">
+
+    <!-- LOGIN -->
+    <div id="loginBox">
+      <input type="email" id="email" placeholder="Correo admin">
+      <input type="password" id="password" placeholder="Contraseña">
+      <select id="fechaAdmin">
+        <option value="">Selecciona una fecha</option>
+        <option value="2025-12-24">24 de diciembre</option>
+        <option value="2025-12-25">25 de diciembre</option>
+      </select>
+
+      <button id="login">Entrar</button>
+    </div>
+
+    <!-- PANEL -->
+    <div id="panel" style="display:none">
+      <h2>Panel de Citas</h2>
+      <div id="listaCitas"></div>
+    </div>
+
+  </div>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+/* =========================
+   FUENTE BARBERÍA MODERNA
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Oswald', sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+
+.header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.logo {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  margin: 10px 0;
+  font-size: 2.2rem;
+}
+
+body {
+  margin: 20px;
+  background: radial-gradient(circle at top, #111, #000);
+  color: #f5f5f5;
+
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+#panel {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(20, 20, 20, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 25px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+
+/* =========================
+   TITULO
+========================= */
+#panel h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #d4af37;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 8px rgba(212,175,55,0.5);
+}
+
+/* =========================
+   BOTONES
+========================= */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #d4af37, #b8962e);
+  color: #000;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(212,175,55,0.4);
+}
+
+/* =========================
+   LISTA DE CITAS
+========================= */
+#listaCitas {
+  margin-top: 20px;
+}
+
+/* =========================
+   CITA CARD
+========================= */
+.cita {
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: relative;
+}
+
+/* =========================
+   HORA
+========================= */
+.cita strong {
+  color: #d4af37;
+  font-size: 16px;
+}
+
+/* =========================
+   BOTÓN ELIMINAR
+========================= */
+.cita button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: auto;
+  padding: 6px 10px;
+  font-size: 13px;
+  background: transparent;
+  color: #d4af37;
+  border: 1px solid rgba(212,175,55,0.4);
+}
+
+.cita button:hover {
+  background: rgba(212,175,55,0.15);
+}
+
+/* =========================
+   LOGIN INPUTS
+========================= */
+#email, #password {
+  margin-bottom: 10px;
+}
+
+/* =========================
+   CONTENEDOR GENERAL
+========================= */
+.admin-container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* =========================
+   LOGIN BOX
+========================= */
+#loginBox {
+  background: rgba(20, 20, 20, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 25px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

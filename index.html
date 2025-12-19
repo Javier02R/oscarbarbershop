@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agenda | Barbería</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- logica agenda js-->
+  <script type="module" src="agenda.js"></script>
+
+
+  <!-- Quitar error favicon -->
+  <link rel="icon" href="data:,">
+</head>
+
+<!-- MODAL RESERVA -->
+<div class="modal hidden" id="modalReserva">
+  <div class="modal-card">
+    <h3>Reservar cita</h3>
+
+    <p id="modalHora" class="modal-hora"></p>
+
+    <input type="text" id="nombre" placeholder="Nombre completo">
+    <input type="tel" id="telefono" placeholder="Teléfono">
+
+    <div class="modal-actions">
+      <button class="btn btn-cancelar" id="cancelar">Cancelar</button>
+      <button class="btn btn-confirmar" id="confirmar">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <img src="logob.png" alt="Logo Barbería" class="logo">
+    <h1>Agenda tu cita</h1>
+    <p>24 y 25 de diciembre</p>
+  </header>
+
+  <!-- CONTENEDOR -->
+  <main class="container">
+
+    <!-- SELECTOR FECHA -->
+    <div class="card">
+      <label for="fecha">Selecciona el día</label>
+      <select id="fecha">
+        <option value="2025-12-24">24 de diciembre</option>
+        <option value="2025-12-25">25 de diciembre</option>
+      </select>
+    </div>
+
+    <!-- HORARIOS -->
+    <div class="card">
+      <h2>Horarios disponibles</h2>
+
+      <div class="horarios">
+        <!-- EJEMPLOS VISUALES -->
+        <div class="hora disponible">07:00 - 08:00</div>
+        <div class="hora reservado">08:00 - 09:00</div>
+        <div class="hora disponible">09:00 - 10:00</div>
+        <div class="hora reservado">10:00 - 11:00</div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© Barbería • Agenda digital</p>
+  </footer>
+
+</body>
+</html>
